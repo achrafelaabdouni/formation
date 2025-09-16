@@ -1,0 +1,42 @@
+body{
+    background-color: #178582;
+    
+}
+h2{
+    padding:3% ;
+    color: #BFA181;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+div{
+    border: 1px solid ;
+    border-radius: 10px;
+    background-color: #0A1828;
+    
+    margin-top: 8%;
+    margin-right:15% ;
+    margin-left: 38%;
+    margin-bottom: 15%;
+    width: 25%;
+   
+box-shadow: 9px 10px 3px #BFA181  ;
+
+}
+input{
+    margin: 5%;
+    width: 90%;
+    color: #178582;
+    background-color: #BFA181;
+    border: 1 solid beige;
+    border-radius: 5px;
+}
+p{
+    margin: 3%;
+    padding: 5%;
+    color: #178582;
+    font-family: Arial, Helvetica, sans-serif;
+}
+p a{
+    color: #BFA181;
+}
+
+

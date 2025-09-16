@@ -1,0 +1,29 @@
+body{
+background-color: #178582;
+}
+header{
+    background-color:#0A1828 ;
+    color: #178582;
+}
+.card{
+    border:none;
+    margin: 3%;
+    background-color: bisque;
+}
+footer{
+    background-color: #BFA181;
+    color: #178582;
+    bottom: 0;
+    
+    width: 100%;
+    padding: 1px 0;
+}
+.card-title{
+    color:#BFA181;
+}
+p{
+    color: #0A1828;
+}
+h2{
+    font-family:  Verdana, Geneva, Tahoma, sans-serif;
+}

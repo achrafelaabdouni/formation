@@ -1,0 +1,39 @@
+body{
+    background-color: #0A1828;
+}
+header{
+    background-color:#178582 ;
+    color: #0A1828;
+}
+form{
+    border:1 solid #178582
+}
+
+input , textarea{
+    margin: 2%;
+    color: #178582;
+    background-color: bisque;
+    padding: 1%;
+    border-radius: 5px;
+    width: 20%;
+    border: none;
+}
+.ac{
+    margin: 1%;
+    color: #0A1828;
+    background-color: #178582;
+    border: none;
+    border-radius: 20px;
+    width: 13%; 
+    height: 3%;
+}
+.ac:hover{
+          background-color: #BFA181;
+}
+footer{
+    background-color: #BFA181;
+    color:#178582;
+}
+h2{
+    font-family:  Verdana, Geneva, Tahoma, sans-serif;
+}

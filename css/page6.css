@@ -1,0 +1,31 @@
+body{
+    background-color: #BFA181;
+}
+header{
+    background-color:#178582 ;
+    color: #BFA181;
+}
+table{
+    background-color: #0A1828;
+    width: 80%;
+    border: 2px solid white;
+    margin: 10%;
+    margin-top: 5%;
+
+}
+h3{
+    font-family:  Verdana, Geneva, Tahoma, sans-serif;
+}
+th{
+    color:#BFA181;
+}
+td{
+    color:#178582;
+    padding:10px ;
+}
+td:hover{
+    color: #0A1828;
+    background-color: #178582;
+    border: #0A1828 ;
+}
+
